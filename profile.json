@@ -1,0 +1,62 @@
+{
+  "profile_id": "https://github.com/mizcausevic-dev/respa-readiness-evidence-bundle",
+  "profile_name": "RESPA Readiness Evidence Bundle Profile",
+  "profile_version": "0.1",
+  "based_on": {
+    "spec": "https://github.com/mizcausevic-dev/evidence-bundle-spec",
+    "spec_version": "0.1"
+  },
+  "description": "PropTech-specific profile of the Evidence Bundle spec scoped to the RESPA disclosure-and-recordkeeping framework + TILA-RESPA Integrated Disclosure (TRID) + Section 8 anti-kickback + escrow rules + ECOA Reg B credit-decision recordkeeping + Fair Housing Act + HMDA reporting + GLBA Safeguards obligations under 12 CFR Part 1024, 12 CFR Part 1026, 12 CFR Part 1002, 12 CFR Part 1003, 16 CFR Parts 313 + 314. Names the evidence items a mortgage lender, residential broker, title company, CFPB examiner, DOJ fair-lending team, HUD investigator, or PropTech procurement reviewer expects when reading a RESPA-readiness bundle. Pairs with state real-estate-commission + mortgage-licensee bundles produced separately.",
+  "compliance_reference": {
+    "primary_framework": "RESPA — Real Estate Settlement Procedures Act",
+    "primary_citation": "12 USC §2601 + 12 CFR Part 1024 (Regulation X)",
+    "primary_url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1024",
+    "implementing_authority": "CFPB — Consumer Financial Protection Bureau",
+    "implementing_authority_url": "https://www.consumerfinance.gov/",
+    "supplementary_frameworks": [
+      {"title": "TILA-RESPA Integrated Disclosure (TRID) — 12 CFR Part 1026 + Part 1024 amendments",   "url": "https://www.consumerfinance.gov/policy-compliance/rulemaking/regulations/1026/19/"},
+      {"title": "ECOA Regulation B — 12 CFR Part 1002",                                                "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1002"},
+      {"title": "Fair Housing Act — 42 USC §3601 + 24 CFR Part 100",                                  "url": "https://www.ecfr.gov/current/title-24/part-100"},
+      {"title": "HMDA — Regulation C — 12 CFR Part 1003",                                              "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1003"},
+      {"title": "GLBA Privacy Rule — 16 CFR Part 313",                                                 "url": "https://www.ftc.gov/legal-library/browse/rules/financial-privacy-rule"},
+      {"title": "GLBA Safeguards Rule — 16 CFR Part 314",                                              "url": "https://www.ftc.gov/legal-library/browse/rules/safeguards-rule"}
+    ]
+  },
+  "language_guardrail": "This profile is readiness scaffolding for RESPA-evidence + adjacent-federal-floor evidence assembly. It does not establish RESPA, TRID, ECOA, Fair Housing Act, HMDA, GLBA, or state-real-estate-commission compliance. Does not substitute for a mortgage lender's overall consumer-protection program. Interpretation of whether specific evidence is sufficient for any compliance posture is the institution's + the regulator's determination.",
+  "respa_obligation_families": [
+    {"family_id": "loan-estimate-trid",                  "citation": "12 CFR §1024.7 + 12 CFR §1026.37",     "title": "Loan Estimate (TRID)",                                                "required_implementation_specifications": ["le-template-current", "le-3-business-day-delivery", "le-tolerance-tracking", "le-good-faith-redisclosure"]},
+    {"family_id": "closing-disclosure-trid",             "citation": "12 CFR §1026.38 + §1026.19(f)",         "title": "Closing Disclosure (TRID)",                                            "required_implementation_specifications": ["cd-template-current", "cd-3-business-day-pre-consummation-rule", "cd-tolerance-cure-process", "cd-corrected-cd-process"]},
+    {"family_id": "section-8-anti-kickback",             "citation": "12 USC §2607 + 12 CFR §1024.14",       "title": "Section 8 anti-kickback + fee-splitting",                              "required_implementation_specifications": ["referral-fee-policy", "marketing-services-agreement-review", "co-marketing-rules", "joint-venture-section-8c-policy"]},
+    {"family_id": "affiliated-business-arrangement",     "citation": "12 CFR §1024.15",                       "title": "Affiliated Business Arrangement disclosures",                          "required_implementation_specifications": ["aba-disclosure-template", "aba-roster-current", "aba-no-required-use-policy"]},
+    {"family_id": "escrow-account-rules",                "citation": "12 CFR §1024.17",                       "title": "Escrow account rules",                                                  "required_implementation_specifications": ["initial-escrow-deposit-policy", "annual-escrow-analysis", "shortage-deficiency-notice", "surplus-refund-process"]},
+    {"family_id": "ecoa-reg-b-recordkeeping",            "citation": "12 CFR §1002.12",                       "title": "ECOA Reg B recordkeeping (25-month floor)",                            "required_implementation_specifications": ["application-record-storage", "adverse-action-notice-records", "appraisal-and-valuation-records", "government-monitoring-records"]},
+    {"family_id": "hmda-reporting",                      "citation": "12 CFR Part 1003",                      "title": "HMDA reporting",                                                        "required_implementation_specifications": ["lar-data-collection", "lar-data-quality-checks", "lar-annual-submission", "covered-institution-determination"]},
+    {"family_id": "fair-lending-program",                "citation": "ECOA + Fair Housing Act + interagency", "title": "Fair-lending program",                                                  "required_implementation_specifications": ["fair-lending-policy", "fair-lending-monitoring-program", "fair-lending-committee-charter", "ai-model-fair-lending-testing", "complaint-tracking-fair-lending-tagged"]},
+    {"family_id": "glba-safeguards-program",             "citation": "16 CFR Part 314",                       "title": "GLBA Safeguards program",                                              "required_implementation_specifications": ["written-information-security-program", "qualified-individual-designation", "risk-assessment-current", "vendor-monitoring", "incident-response-plan-current"]},
+    {"family_id": "ai-vendor-procurement-controls",      "citation": "Interagency model risk management + AI governance", "title": "AI vendor procurement controls",                       "required_implementation_specifications": ["decision-card-per-vendor", "data-protection-addendum-per-vendor", "model-risk-management-document-per-vendor", "annual-fair-lending-attestation-per-vendor", "no-autonomous-adverse-action-attestation"]}
+  ],
+  "conformance": {
+    "label_convention": "A bundle conforming to this profile MUST set bundle.labels.profile = 'respa-readiness-v0.1' and SHOULD set bundle.labels.lender_designation, bundle.labels.lender_state_code, bundle.labels.nmls_id, bundle.labels.period.",
+    "control_family_label": "Each item carries labels.control_family corresponding to the respa_obligation_families[].family_id",
+    "control_spec_label": "Each item carries labels.control_spec corresponding to a required_implementation_specifications[*] entry within its control_family",
+    "decision_documents": "For each implementation specification the institution implements via a documented alternative or accepted residual risk, a decision.<spec>.json document MUST accompany the bundle (Decision Card-conforming preferred)",
+    "signing": "Bundles MUST be signed. Unsigned bundles are draft artifacts only."
+  },
+  "audit_stream_emission": {
+    "convention": "Each lifecycle event of a conforming bundle emits ONE event to the publisher's audit-stream.",
+    "events": [
+      {"kind": "respa_readiness.bundle_published",      "when": "Bundle first published"},
+      {"kind": "respa_readiness.gap_detected",            "when": "An implementation specification transitions from 'evidence-present' to 'evidence-missing' or 'evidence-expired'"},
+      {"kind": "respa_readiness.remediation_committed",   "when": "A decision document is added or updated for a gap"},
+      {"kind": "respa_readiness.freshness_expired",       "when": "The annual freshness window closes without a new bundle published"}
+    ],
+    "signing": "Events are ed25519-signed under the publisher's signing key (convention: /.well-known/keys/respa-readiness-signer.json)."
+  },
+  "what_this_profile_is_not": [
+    "An attestation of RESPA, ECOA, Fair Housing Act, HMDA, or GLBA compliance",
+    "A substitute for the lender's overall consumer-protection program",
+    "A substitute for the lender's state-real-estate-commission + state-mortgage-license bundles",
+    "A substitute for the CFPB exam evidence package",
+    "A diagnostic for what specific evidence a CFPB examiner or DOJ fair-lending attorney would accept"
+  ]
+}

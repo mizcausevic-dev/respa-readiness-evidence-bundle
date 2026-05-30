@@ -1,0 +1,61 @@
+{
+  "evidence_bundle_version": "0.1",
+  "bundle": {
+    "id": "pacific-coast-2026-q3-respa",
+    "subject": "Pacific Coast Mortgage Holdings — 2026 Q3 RESPA Readiness Bundle",
+    "purpose": "compliance-disclosure",
+    "created_at": "2026-09-30T16:00:00Z",
+    "creator": "compliance-officer@pacificcoast-mortgage.example",
+    "expires_at": "2027-09-30T00:00:00Z",
+    "labels": {
+      "profile": "respa-readiness-v0.1",
+      "lender_designation": "depository-institution",
+      "lender_state_code": "CA",
+      "nmls_id": "PACCO-MTG-1234567",
+      "period": "2026-Q3"
+    }
+  },
+  "items": [
+    {"id": "le-template-2026", "path": "content/loan-estimate-template-2026.pdf", "media_type": "application/pdf", "sha256": "a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1", "size_bytes": 184320, "labels": {"control_family": "loan-estimate-trid", "control_spec": "le-template-current", "required_or_recommended": "required"}},
+    {"id": "le-delivery-policy", "path": "content/le-3-business-day-delivery-policy.md", "media_type": "text/markdown", "sha256": "a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2a2", "size_bytes": 12288, "labels": {"control_family": "loan-estimate-trid", "control_spec": "le-3-business-day-delivery", "required_or_recommended": "required"}},
+    {"id": "cd-template-2026", "path": "content/closing-disclosure-template-2026.pdf", "media_type": "application/pdf", "sha256": "a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3a3", "size_bytes": 188416, "labels": {"control_family": "closing-disclosure-trid", "control_spec": "cd-template-current", "required_or_recommended": "required"}},
+    {"id": "cd-pre-consummation-policy", "path": "content/cd-3-business-day-pre-consummation-policy.md", "media_type": "text/markdown", "sha256": "a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4a4", "size_bytes": 8192, "labels": {"control_family": "closing-disclosure-trid", "control_spec": "cd-3-business-day-pre-consummation-rule", "required_or_recommended": "required"}},
+    {"id": "section-8-referral-fee-policy", "path": "content/section-8-referral-fee-policy.md", "media_type": "text/markdown", "sha256": "a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5a5", "size_bytes": 16384, "labels": {"control_family": "section-8-anti-kickback", "control_spec": "referral-fee-policy", "required_or_recommended": "required"}},
+    {"id": "msa-review-checklist", "path": "content/marketing-services-agreement-review-checklist.md", "media_type": "text/markdown", "sha256": "a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6a6", "size_bytes": 10240, "labels": {"control_family": "section-8-anti-kickback", "control_spec": "marketing-services-agreement-review", "required_or_recommended": "required"}},
+    {"id": "aba-disclosure-template", "path": "content/aba-disclosure-template.pdf", "media_type": "application/pdf", "sha256": "a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7a7", "size_bytes": 12288, "labels": {"control_family": "affiliated-business-arrangement", "control_spec": "aba-disclosure-template", "required_or_recommended": "required"}},
+    {"id": "aba-roster-2026q3", "path": "content/aba-roster-2026q3.json", "media_type": "application/json", "sha256": "a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8a8", "size_bytes": 16384, "labels": {"control_family": "affiliated-business-arrangement", "control_spec": "aba-roster-current", "required_or_recommended": "required"}},
+    {"id": "escrow-policy", "path": "content/escrow-account-policy.md", "media_type": "text/markdown", "sha256": "a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9a9", "size_bytes": 14336, "labels": {"control_family": "escrow-account-rules", "control_spec": "initial-escrow-deposit-policy", "required_or_recommended": "required"}},
+    {"id": "annual-escrow-analysis-2026", "path": "content/annual-escrow-analysis-summary-2026.json", "media_type": "application/json", "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "size_bytes": 49152, "labels": {"control_family": "escrow-account-rules", "control_spec": "annual-escrow-analysis", "required_or_recommended": "required"}},
+    {"id": "ecoa-recordkeeping-policy", "path": "content/ecoa-reg-b-recordkeeping-policy.md", "media_type": "text/markdown", "sha256": "abababababababababababababababababababababababababababababababab", "size_bytes": 12288, "labels": {"control_family": "ecoa-reg-b-recordkeeping", "control_spec": "application-record-storage", "required_or_recommended": "required"}},
+    {"id": "adverse-action-notice-template", "path": "content/adverse-action-notice-template.pdf", "media_type": "application/pdf", "sha256": "acacacacacacacacacacacacacacacacacacacacacacacacacacacacacacacac", "size_bytes": 16384, "labels": {"control_family": "ecoa-reg-b-recordkeeping", "control_spec": "adverse-action-notice-records", "required_or_recommended": "required"}},
+    {"id": "hmda-lar-2026-q3", "path": "content/hmda-lar-2026-q3-snapshot.json", "media_type": "application/json", "sha256": "adadadadadadadadadadadadadadadadadadadadadadadadadadadadadadadad", "size_bytes": 65536, "labels": {"control_family": "hmda-reporting", "control_spec": "lar-data-collection", "required_or_recommended": "required"}},
+    {"id": "hmda-data-quality-report", "path": "content/hmda-data-quality-report-2026q3.md", "media_type": "text/markdown", "sha256": "aeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeaeae", "size_bytes": 12288, "labels": {"control_family": "hmda-reporting", "control_spec": "lar-data-quality-checks", "required_or_recommended": "required"}},
+    {"id": "fair-lending-policy", "path": "content/fair-lending-policy.md", "media_type": "text/markdown", "sha256": "afafafafafafafafafafafafafafafafafafafafafafafafafafafafafafafaf", "size_bytes": 24576, "labels": {"control_family": "fair-lending-program", "control_spec": "fair-lending-policy", "required_or_recommended": "required"}},
+    {"id": "fair-lending-committee-charter", "path": "content/fair-lending-committee-charter.md", "media_type": "text/markdown", "sha256": "babababababababababababababababababababababababababababababababa", "size_bytes": 8192, "labels": {"control_family": "fair-lending-program", "control_spec": "fair-lending-committee-charter", "required_or_recommended": "required"}},
+    {"id": "ai-model-fair-lending-testing-2026q3", "path": "content/ai-model-fair-lending-testing-2026q3.json", "media_type": "application/json", "sha256": "bcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbcbc", "size_bytes": 32768, "labels": {"control_family": "fair-lending-program", "control_spec": "ai-model-fair-lending-testing", "required_or_recommended": "required"}},
+    {"id": "wisp-2026", "path": "content/written-information-security-program-2026.pdf", "media_type": "application/pdf", "sha256": "bdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbdbd", "size_bytes": 102400, "labels": {"control_family": "glba-safeguards-program", "control_spec": "written-information-security-program", "required_or_recommended": "required"}},
+    {"id": "glba-qualified-individual-designation", "path": "content/glba-qualified-individual-designation.md", "media_type": "text/markdown", "sha256": "bebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebebe", "size_bytes": 6144, "labels": {"control_family": "glba-safeguards-program", "control_spec": "qualified-individual-designation", "required_or_recommended": "required"}},
+    {"id": "ai-vendor-decision-cards-roster", "path": "content/ai-vendor-decision-cards-roster-2026q3.json", "media_type": "application/json", "sha256": "c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1c1", "size_bytes": 24576, "labels": {"control_family": "ai-vendor-procurement-controls", "control_spec": "decision-card-per-vendor", "required_or_recommended": "required"}},
+    {"id": "ai-vendor-mrm-documents", "path": "content/ai-vendor-model-risk-management-documents-2026q3.json", "media_type": "application/json", "sha256": "c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2c2", "size_bytes": 32768, "labels": {"control_family": "ai-vendor-procurement-controls", "control_spec": "model-risk-management-document-per-vendor", "required_or_recommended": "required"}},
+    {"id": "no-autonomous-aaa-attestation-vendorr", "path": "content/no-autonomous-adverse-action-attestation-vendorr.json", "media_type": "application/json", "sha256": "c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3", "size_bytes": 6144, "labels": {"control_family": "ai-vendor-procurement-controls", "control_spec": "no-autonomous-adverse-action-attestation", "required_or_recommended": "required"}},
+    {"id": "decision-vendorr-fair-lending-gap-tutorai", "path": "content/decision-vendorr-fair-lending-gap.json", "media_type": "application/json", "sha256": "c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4c4", "size_bytes": 8192, "labels": {"control_family": "fair-lending-program", "control_spec": "ai-model-fair-lending-testing", "required_or_recommended": "required", "decision_status": "remediation-pending"}}
+  ],
+  "relationships": [
+    {"from": "ai-vendor-mrm-documents",             "kind": "references",     "to": "ai-vendor-decision-cards-roster"},
+    {"from": "decision-vendorr-fair-lending-gap-tutorai", "kind": "remediates", "to": "ai-model-fair-lending-testing-2026q3"},
+    {"from": "annual-escrow-analysis-2026",         "kind": "operationalizes", "to": "escrow-policy"},
+    {"from": "hmda-lar-2026-q3",                    "kind": "operationalizes", "to": "fair-lending-policy"}
+  ],
+  "signature": {
+    "algorithm": "ed25519",
+    "signer_key_uri": "https://pacificcoast-mortgage.example/.well-known/keys/respa-readiness-signer.json#k-2026q3",
+    "signature_b64": "ILLUSTRATIVE_PLACEHOLDER_SIGNATURE_FOR_PROFILE_DOCUMENTATION_PURPOSES_ONLY"
+  },
+  "audit_stream_emission": {
+    "emitted_to": "https://pacificcoast-mortgage.example/.well-known/audit-stream/respa-readiness/pacific-coast-2026-q3-respa.json",
+    "events": [
+      {"kind": "respa_readiness.bundle_published",      "emitted_at": "2026-09-30T16:00:00Z"},
+      {"kind": "respa_readiness.remediation_committed", "emitted_at": "2026-09-30T16:00:00Z", "control_spec": "ai-model-fair-lending-testing", "decision_doc": "decision-vendorr-fair-lending-gap-tutorai"}
+    ]
+  }
+}
